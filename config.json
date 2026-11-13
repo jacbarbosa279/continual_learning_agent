@@ -1,0 +1,15 @@
+{
+  "seed": 42,
+  "seeds": [11, 22, 33, 44, 55],
+  "num_tasks": 5,
+  "train_samples": 1200,
+  "test_samples": 500,
+  "batch_size": 128,
+  "epochs": 15,
+  "learning_rate": 0.003,
+  "hidden_dim": 64,
+  "ewc_lambda": 35.0,
+  "replay_per_task": 200,
+  "replay_ratio": 0.5,
+  "output_dir": "outputs"
+}
