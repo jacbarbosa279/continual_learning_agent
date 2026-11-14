@@ -91,6 +91,9 @@ Build the image:
 docker build -t continual-learning-agent .
 ```
 
+The Docker image uses CPU-only PyTorch to keep the image smaller; use a local Python
+environment if you need CUDA acceleration.
+
 Run the benchmark in a container and persist the generated results to a local folder:
 
 ```bash
